@@ -99,6 +99,13 @@ const react =
   options:
   ['<a>','<Link>','<button>','<img>'],
   answer:'<Link>'
-}
+},
+  {
+    id:16,
+    question:"Which arechitecture react follows?",
+    options:
+      ['hook','probs', 'components','MVC']
+    
+  }
 ]
 export default react;
