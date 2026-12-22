@@ -107,6 +107,13 @@ const cloudcomputing=[
   ['a)NaaS','b)Saas','c)CaaS','d)Iaas'],
   answer:'d)Iaas'
 }
+    {
+        ID:16,
+        question:"What is full form of AWS?",
+  options:
+  ['a)Amazon Web Service','b)Amezing Web service','c)both a and b','d)None'],
+  answer:'d)Iaas'
+    }
 
 ]
 export default cloudcomputing;
