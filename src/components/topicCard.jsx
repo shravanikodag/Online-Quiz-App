@@ -8,7 +8,7 @@ function TopicCard({ logo, name, questions }) {
       <p className="icon-img" aria-hidden="true">{logo}</p>
       <h2>{name}</h2>
       <h2>{questions} questions</h2>
-      <button onClick={() => navigate(`/quiz/${name.toLowerCase()}`)}>Start Quiz</button>
+      <button onClick={() => navigate(`/quiz/${name.toLowerCase()}`)}>START QUIZ</button>
     </div>
   );
 }
